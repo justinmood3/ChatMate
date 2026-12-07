@@ -328,14 +328,8 @@ body {
     align-items: center;
     gap: 12px;
     padding: 12px 16px;
-    width: 100%;
-    border: none;
     background: transparent;
     cursor: pointer;
-    text-align: left;
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
 }
 
 .user:hover {
@@ -356,6 +350,9 @@ body {
     height: 48px;
     border-radius: 50%;
     object-fit: cover;
+    image-rendering: auto;
+    border: 2px solid #fff;
+    box-shadow: 0 0 4px rgba(0,0,0,0.15);
 }
 
 .online-indicator {
