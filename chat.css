@@ -320,8 +320,6 @@ body {
 .list-stack {
     flex: 1;
     overflow-y: auto;
-    width: 48px;
-    height: 48px;
 }
 
 /* User List */
@@ -335,6 +333,9 @@ body {
     background: transparent;
     cursor: pointer;
     text-align: left;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
 }
 
 .user:hover {
