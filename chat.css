@@ -117,8 +117,8 @@ body {
 }
 
 .active-user-info .avatar {
-    width: 20px;
-    height: 20px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
     border: 2px solid white;
     object-fit: cover;
@@ -320,6 +320,8 @@ body {
 .list-stack {
     flex: 1;
     overflow-y: auto;
+    width: 48px;
+    height: 48px;
 }
 
 /* User List */
