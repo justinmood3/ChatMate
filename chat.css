@@ -327,9 +327,12 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 12px 16px;
+    padding: 8px 12px;
     background: transparent;
     cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    border-left: 3px solid transparent; /* keeps text from shifting when active */
 }
 
 .user:hover {
@@ -338,16 +341,17 @@ body {
 
 .user.active {
     background: #e3f2fd;
-    border-left: 3px solid #667eea;
+    border-left-color: #667eea;
 }
 
 .user-avatar-wrapper {
     position: relative;
+    flex-shrink: 0; /* avatar never gets squashed */
 }
 
 .user-avatar-wrapper .avatar {
-    width: 48px;
-    height: 48px;
+    width: 28px;
+    height: 28px;
     border-radius: 50%;
     object-fit: cover;
     image-rendering: auto;
